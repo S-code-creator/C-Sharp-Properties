@@ -1,0 +1,14 @@
+F:\C-Sharp-Properties\bin\Debug\net9.0\C-Sharp-Properties.exe
+F:\C-Sharp-Properties\bin\Debug\net9.0\C-Sharp-Properties.deps.json
+F:\C-Sharp-Properties\bin\Debug\net9.0\C-Sharp-Properties.runtimeconfig.json
+F:\C-Sharp-Properties\bin\Debug\net9.0\C-Sharp-Properties.dll
+F:\C-Sharp-Properties\bin\Debug\net9.0\C-Sharp-Properties.pdb
+F:\C-Sharp-Properties\obj\Debug\net9.0\C-Sharp-Properties.GeneratedMSBuildEditorConfig.editorconfig
+F:\C-Sharp-Properties\obj\Debug\net9.0\C-Sharp-Properties.AssemblyInfoInputs.cache
+F:\C-Sharp-Properties\obj\Debug\net9.0\C-Sharp-Properties.AssemblyInfo.cs
+F:\C-Sharp-Properties\obj\Debug\net9.0\C-Sharp-Properties.csproj.CoreCompileInputs.cache
+F:\C-Sharp-Properties\obj\Debug\net9.0\C-Sharp-Properties.dll
+F:\C-Sharp-Properties\obj\Debug\net9.0\refint\C-Sharp-Properties.dll
+F:\C-Sharp-Properties\obj\Debug\net9.0\C-Sharp-Properties.pdb
+F:\C-Sharp-Properties\obj\Debug\net9.0\C-Sharp-Properties.genruntimeconfig.cache
+F:\C-Sharp-Properties\obj\Debug\net9.0\ref\C-Sharp-Properties.dll
